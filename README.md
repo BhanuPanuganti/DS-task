@@ -11,7 +11,7 @@ The goal of this analysis is to understand how trader performance and behavior c
 ## What To Look For
 
 - The notebook is the narrated version of the analysis.
-- `analysis.py` reproduces the full workflow and exports the charts.
+- `trader_sentiment_analysis.py` reproduces the full workflow and exports the charts.
 - The main story is simple: traders do more in Fear, but not necessarily better.
 
 ---

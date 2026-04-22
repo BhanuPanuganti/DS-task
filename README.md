@@ -22,7 +22,7 @@ The goal of this analysis is to understand how trader performance and behavior c
 pip install -r requirements.txt
 
 # Run the full analysis (generates all charts):
-python analysis.py
+python trader_sentiment_analysis.py
 
 # Or open the notebook:
 jupyter notebook trader_sentiment_analysis.ipynb
